@@ -30,3 +30,4 @@ wheels/
 
 # Node modules
 node_modules/
+.env
